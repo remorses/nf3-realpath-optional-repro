@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "setup": "node setup-fixture.mjs",
+    "repro": "node setup-fixture.mjs && node repro.mjs"
+  },
+  "dependencies": {
+    "nf3": "0.3.17"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.1"
+  }
+}
